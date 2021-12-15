@@ -1,5 +1,3 @@
-# Akvo React Form
-
 Simple react component for building webforms. [View Demo](https://akvo.github.io/akvo-react-form/)
 
 
